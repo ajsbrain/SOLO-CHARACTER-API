@@ -1,10 +1,10 @@
-package entity;
+package com.example.characterapi.entity;
 
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "characters")
-public class Character {
+public class GameCharacter {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
