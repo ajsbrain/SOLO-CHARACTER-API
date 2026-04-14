@@ -8,7 +8,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "characters")
-public class Character {
+public class GameCharacter {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -16,14 +16,16 @@ public class Character {
 
     private String name;
     private String universe;
+    private String imageUrl;
 
-    public Character() {}
-    public Character(String name, String universe) {
+    public GameCharacter() {}
+
+    public GameCharacter(String name, String universe, String imageUrl) {
         this.name = name;
         this.universe = universe;
+        this.imageUrl = imageUrl;
     }
 
-    // Getters & setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
@@ -32,4 +34,7 @@ public class Character {
 
     public String getUniverse() { return universe; }
     public void setUniverse(String universe) { this.universe = universe; }
+
+    public String getImageUrl() { return imageUrl; }
+    public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
 }
